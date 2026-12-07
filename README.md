@@ -45,4 +45,9 @@ numérica).
 
 Declaración de uso de AI   
 Declaro que he utilizado herramientas de IA para buscar información necesaria para llevar acabo el problema de la forma esperada.  
-Adjunto los prompts utilizados como evidencia. 
+Adjunto los prompts utilizados como evidencia.  
+
+Durante el desarrollo del proyecto se utilizó ChatGPT como herramienta de apoyo para la comprensión de conceptos de programación,   
+la validación de datos, el análisis de estructuras de control e instrucciones de ejecución. Su uso facilitó la comprensión de la lógica  
+del sistema y la documentación técnica del proyecto.
+
